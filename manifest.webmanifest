@@ -1,6 +1,6 @@
 {
-  "name": "KenKen Dungeon",
-  "short_name": "KenKen Dungeon",
+  "name": "KenKen Quest",
+  "short_name": "KenKen Quest",
   "description": "Fight Brain Rot by solving KenKen. Sharpen your Kencils.",
   "start_url": "./",
   "scope": "./",
