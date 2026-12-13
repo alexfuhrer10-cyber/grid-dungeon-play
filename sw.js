@@ -21,7 +21,7 @@
 
    The rule now: NOTHING in here may reject. A miss falls back to the cache, then
    to whatever is there, and the page decides what to do about it. */
-const CACHE = "kkd-1253";
+const CACHE = "kkd-1254";
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
