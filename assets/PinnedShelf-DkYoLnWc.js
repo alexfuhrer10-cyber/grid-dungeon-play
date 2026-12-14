@@ -1,4 +1,4 @@
-import{j as e}from"./vendor-BriE5KIz.js";import{G as S}from"./ArcadeEmblems-DrJLHRHg.js";import{P as a,p as w,b as A,t as j,o as k}from"./arcadeInk-ClZTNBUD.js";import{a as z,S as g}from"./index-Da4H3CkO.js";const P=`
+import{j as e}from"./vendor-BriE5KIz.js";import{G as S}from"./ArcadeEmblems-DrJLHRHg.js";import{P as a,p as w,b as A,t as j,o as k}from"./arcadeInk-ClZTNBUD.js";import{a as z,S as g}from"./index-BPwpK0M-.js";const P=`
 .arcPress { -webkit-tap-highlight-color: transparent; transition: transform .09s ease, filter .09s ease; }
 .arcPress:active { transform: scale(.982); filter: brightness(1.06); }
 .arcPress:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
